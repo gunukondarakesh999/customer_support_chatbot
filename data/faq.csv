@@ -1,0 +1,9 @@
+intent,patterns,response
+greeting,"hi|hello|hey|good morning|good evening","Hello! How can I help you today?"
+card_block,"block card|lost card|stolen card|freeze my card|unauthorized transaction","I can help block your card. Please confirm your details."
+loan,"loan|apply loan|need loan|personal loan|car loan|home loan","We provide different types of loans. Can you tell me if you need a personal, car, or home loan?"
+balance,"balance|account balance|check balance|remaining amount","You can check your balance in our mobile app or I can help you if you provide details."
+thanks,"thanks|thank you|thx|ty","You're welcome! Happy to help 😊"
+goodbye,"bye|goodbye|see you later|talk to you soon","Goodbye! Have a great day!"
+support_email,"email|customer care email|support email","You can reach us at support@bank.com."
+credit_card,"apply credit card|credit card|new credit card","You can apply for a credit card online. Do you want me to share the link?"
